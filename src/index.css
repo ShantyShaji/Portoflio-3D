@@ -63,7 +63,6 @@ canvas {
 :root[data-theme="light"] #home,
 :root[data-theme="light"] #about,
 :root[data-theme="light"] #skills,
-:root[data-theme="light"] #projects,
 :root[data-theme="light"] #experience,
 :root[data-theme="light"] #contact {
   background-color: #f5f7fb !important;
@@ -75,7 +74,6 @@ canvas {
 :root[data-theme="light"] #about h3,
 :root[data-theme="light"] #about h4,
 :root[data-theme="light"] #skills h2,
-:root[data-theme="light"] #projects h2,
 :root[data-theme="light"] #experience h2,
 :root[data-theme="light"] #experience h3,
 :root[data-theme="light"] #experience h4,
@@ -87,7 +85,6 @@ canvas {
 :root[data-theme="light"] #home p,
 :root[data-theme="light"] #about p,
 :root[data-theme="light"] #skills p,
-:root[data-theme="light"] #projects p,
 :root[data-theme="light"] #experience p,
 :root[data-theme="light"] #contact p,
 :root[data-theme="light"] #contact label,
@@ -98,7 +95,6 @@ canvas {
 
 :root[data-theme="light"] #about [class*="rounded-"],
 :root[data-theme="light"] #skills [class*="rounded-"],
-:root[data-theme="light"] #projects [class*="rounded-"],
 :root[data-theme="light"] #experience [class*="rounded-"],
 :root[data-theme="light"] #contact [class*="rounded-"] {
   --text-primary: #171827;
