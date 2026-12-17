@@ -82,11 +82,11 @@ function Planet({ skill, index, paused, onHover }) {
     if (!groupRef.current) return;
     if (!paused) {
       groupRef.current.rotation.y =
-        state.clock.elapsedTime * skill.speed + startAngle;
+        state.clock.elapsedTime * skill.speed * 0.45 + startAngle;
     }
     if (meshRef.current) {
       meshRef.current.position.y =
-        Math.sin(state.clock.elapsedTime * 1.5 + index) * 0.15 +
+        Math.sin(state.clock.elapsedTime * 0.75 + index) * 0.15 +
         skill.yOffset;
     }
   });
@@ -187,7 +187,7 @@ function Planet({ skill, index, paused, onHover }) {
 function Sun() {
   const meshRef = useRef();
   useFrame((state) => {
-    if (meshRef.current) meshRef.current.rotation.y = state.clock.elapsedTime * 0.2;
+    if (meshRef.current) meshRef.current.rotation.y = state.clock.elapsedTime * 0.09;
   });
   return (
     <group>

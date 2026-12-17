@@ -22,11 +22,11 @@ function Spaceship({ reduced }) {
     const flicker = 0.85 + Math.sin(t * 22) * 0.12 + Math.sin(t * 9) * 0.05;
     if (flameCore.current) {
       flameCore.current.scale.set(1, flicker, 1);
-      flameCore.current.material.opacity = 0.9 + Math.sin(t * 26) * 0.08;
+      flameCore.current.material.opacity = 0.42 + Math.sin(t * 26) * 0.04;
     }
     if (flameOuter.current) {
       flameOuter.current.scale.set(1.15, flicker * 1.15, 1.15);
-      flameOuter.current.material.opacity = 0.35 + Math.sin(t * 18) * 0.1;
+      flameOuter.current.material.opacity = 0.12 + Math.sin(t * 18) * 0.035;
     }
 
     const pulse = 0.5 + Math.sin(t * 3) * 0.5;
@@ -106,13 +106,13 @@ function Spaceship({ reduced }) {
       </mesh>
       <mesh ref={flameOuter} position={[0, -1.42, 0]}>
         <coneGeometry args={[0.26, 0.85, 16, 1, true]} />
-        <meshBasicMaterial color="#7FD5E8" transparent opacity={0.4} blending={THREE.AdditiveBlending} depthWrite={false} />
+        <meshBasicMaterial color="#7FD5E8" transparent opacity={0.14} blending={THREE.AdditiveBlending} depthWrite={false} />
       </mesh>
       <mesh ref={flameCore} position={[0, -1.35, 0]}>
         <coneGeometry args={[0.16, 0.7, 16, 1, true]} />
-        <meshBasicMaterial color="#EAF7FA" transparent opacity={0.95} blending={THREE.AdditiveBlending} depthWrite={false} />
+        <meshBasicMaterial color="#EAF7FA" transparent opacity={0.45} blending={THREE.AdditiveBlending} depthWrite={false} />
       </mesh>
-      <pointLight position={[0, -1.2, 0]} intensity={2.2} distance={3.5} color="#9FE2F0" />
+      <pointLight position={[0, -1.2, 0]} intensity={0.8} distance={2.8} color="#9FE2F0" />
       <mesh position={[-0.62, -0.06, -0.02]}>
         <sphereGeometry args={[0.03, 8, 8]} />
         <meshStandardMaterial ref={navL} color="#ff2a2a" emissive="#ff2a2a" emissiveIntensity={1.2} />

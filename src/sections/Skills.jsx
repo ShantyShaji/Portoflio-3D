@@ -141,7 +141,7 @@ function Skills() {
         whileInView={{ opacity: 1 }}
         viewport={{ once: true }}
         transition={{ duration: 1 }}
-        className="absolute inset-0 cursor-grab active:cursor-grabbing touch-pan-y z-10"
+        className="absolute inset-y-0 left-[4%] right-[4%] cursor-grab active:cursor-grabbing touch-pan-y z-10 md:left-0 md:right-0"
       >
         <SkillsSolarSystem
           onHover={setHoveredSkill}
